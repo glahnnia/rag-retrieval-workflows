@@ -296,3 +296,14 @@ This repository is a practical exploration of the retrieval components of RAG. I
 
 It is intended as a learning and experimentation resource, not a production-ready RAG system.
 
+---
+
+**Project Type:** Applied AI & Retrieval-Augmented Generation (RAG) Portfolio Project  
+**Technologies:** Python, Jupyter Notebook, Voyage AI Embeddings API, Voyage AI Python SDK, Anthropic Claude API, Anthropic Python SDK, python-dotenv  
+**Core Methods:** Text Chunking, Vector Embeddings, Semantic Similarity Search, BM25 Lexical Retrieval, Multi-Index Hybrid Search, Reciprocal Rank Fusion (RRF), Context-Grounded Generation  
+**Data Classification:** Illustrative Sample Text / Demonstration Inputs  
+**Project Status:** Documented RAG Retrieval Workflow Notebook Collection  
+**Repository Scope:** Five Jupyter Notebooks and Retrieval Workflow Documentation
+
+**Developed by Glahnnia "Renee" Rates, MSHS, CCHW II**  
+Public Health Informatics | Applied AI | Workforce Development | Data Analytics
